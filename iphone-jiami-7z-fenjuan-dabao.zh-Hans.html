@@ -19,6 +19,9 @@ ol{padding-left:1.3em} li{margin:.4em 0} .note{color:var(--muted)}
 .cta{display:inline-block;margin:8px 10px 0 0;padding:12px 20px;border-radius:14px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700}
 .cta.alt{background:transparent;color:var(--accent);border:1px solid var(--line)} a{color:var(--accent)}
 </style>
+<!-- ls-clickbeacon:start -->
+<script>(function(){var E='https://office.cait518.cc/api/click';function h(e){try{var t=e.target,l=t&&t.closest&&t.closest('a[href]');if(!l||!navigator.sendBeacon)return;var u=new URL(l.href,location.href),s,k,c,q=u.searchParams;if(u.hostname==='apps.apple.com'){s='apple';k=(u.pathname.match(/\/id(\d+)/)||[])[1]||'';c=q.get('ct')||''}else if(u.hostname==='play.google.com'){s='play';var r=new URLSearchParams(q.get('referrer')||'');k=r.get('utm_campaign')||q.get('id')||'';c=r.get('utm_source')||''}else return;navigator.sendBeacon(E,JSON.stringify({p:location.pathname.slice(0,200),a:k.slice(0,100),ct:c.slice(0,64),s:s}))}catch(_){}}document.addEventListener('click',h,true);document.addEventListener('auxclick',h,true)})();</script>
+<!-- ls-clickbeacon:end -->
 </head>
 <body>
 <main>
@@ -28,6 +31,12 @@ ol{padding-left:1.3em} li{margin:.4em 0} .note{color:var(--muted)}
 <ol><li>先把要发的文件放进“文件”App 或 iCloud 云盘，也可以从分享菜单把文件交给 Zipbox。</li><li>在 Zipbox 里选择创建压缩包，格式选 ZIP 或 7z。</li><li>设置密码，用 AES-256 加密；密码最好另外告诉对方，不要和压缩包放在同一条消息里。</li><li>文件太大发不出去时，选择分卷输出，把压缩包拆成几份分别发送。</li><li>打包好后沿原路分享到邮件或其他应用，或导出到“文件”App 与 iCloud 云盘；常用的话还能用 Siri 快捷指令创建压缩文件。</li></ol>
 <p class="note">全部在设备上完成：Zipbox 不联网、没有账号、不用登录，也没有任何分析或跟踪代码。Zipbox 是 App Store 付费下载 App，一次购买就包含全部功能，没有 App 内购买、订阅或广告。</p>
 <p><a class="cta" href="https://apps.apple.com/cn/app/id6806776579?pt=118326163&amp;ct=sup_zipbox_dbl3&amp;mt=8">在 App Store 下载</a><a class="cta alt" href="https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&amp;referrer=utm_source%3Dsup_zipbox_dbl3%26utm_medium%3Dsupport">在 Google Play 获取</a></p>
+<section id="nianmo-dabao-1222">
+<h2>年末交接：打包之前，先把这一年的文件理一理</h2>
+<p>年底要交接的资料常常散在好几个地方，文件名也不统一。打包之前，可以先在 Zipbox 里把文件重命名、整理好，再创建 ZIP 或 7z，对方解开后一眼就知道哪个是哪个。</p>
+<p>iPhone 版还可以移动文件，把同一个项目的资料归到一起再打包。整理好之后，设密码和分卷照上面的步骤做就行。</p>
+<p><a href="https://apps.apple.com/cn/app/id6806776579?pt=118326163&amp;ct=sup_zipbox_zhhans_1222&amp;mt=8" rel="nofollow noopener">在 App Store 查看 Zipbox</a> · <a href="https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&amp;hl=zh-CN&amp;referrer=utm_source%3Dsup_zipbox_zhhans_1222%26utm_campaign%3Dzipbox" rel="nofollow noopener">Android：Google Play</a></p>
+</section>
 <h2>更多问题</h2>
 <h3>能打包成 RAR 吗？</h3><p>不能。Zipbox 可以创建 ZIP 和 7z 压缩包，RAR 只能打开、不能创建。</p><h3>同事发回来的加密 7z 或分卷压缩包，在 iPhone 上能解开吗？</h3><p>能。有密码、分卷的 ZIP、RAR、7z 都能打开，输入密码后可以先预览内容，只取出需要的文件。</p><h3>文件会上传到服务器吗？</h3><p>不会。压缩、解压都在设备本地处理，Zipbox 不联网、没有账号。</p>
 <h3>我发过去的密码 ZIP，对方说用 iPhone 打不开，该怎么跟他说？</h3><p>先确认密码是另外发给对方的、没有打错。对方用 iPhone 的话，可以在微信里点开压缩包，右上角“…”选“用其他应用打开”交给 Zipbox，输入密码后先看里面有什么，只取出需要的文件；邮件附件和存在“文件”App 里的压缩包也一样能打开。完整步骤可以直接把这篇转给他：<a href="iphone-mima-zip-dakai.zh-Hans.html">iPhone 怎么打开有密码的 ZIP</a>。</p><p><a class="cta alt" href="https://apps.apple.com/cn/app/id6806776579?pt=118326163&amp;ct=sup_zipbox_ex1111b&amp;mt=8">对方也可以在 App Store 下载 Zipbox</a><a class="cta alt" href="https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&amp;referrer=utm_source%3Dsup_zipbox_ex1111b%26utm_medium%3Dsupport">Android 在 Google Play 获取</a></p>
